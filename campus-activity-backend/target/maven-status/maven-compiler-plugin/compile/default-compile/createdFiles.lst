@@ -1,0 +1,4 @@
+com\campus\activity\CampusActivityApplication.class
+com\campus\activity\controller\TestController.class
+com\campus\activity\common\Result.class
+com\campus\activity\config\CorsConfig.class
